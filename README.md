@@ -45,6 +45,6 @@ Frontend-strong full-stack. Currently deep into AI-assisted development and MCP 
 
 ### Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harlan--do-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/harlan-do)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hieudtr8-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hieudtr8)
 [![npm](https://img.shields.io/badge/npm-hieudtr8-CB3837?style=flat&logo=npm&logoColor=white)](https://npmjs.com/~hieudtr8)
 [![Email](https://img.shields.io/badge/Email-hieudtr8@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hieudtr8@gmail.com)
