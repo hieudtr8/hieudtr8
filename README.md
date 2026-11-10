@@ -4,7 +4,7 @@ Mobile and web engineer in Hanoi, Vietnam (GMT+7). I build with React Native, Ex
 
 ### Now
 
-Since March 2026 I have been an independent contractor for Quantli, an Australian retail investing platform. I built its iOS and Android app from the first commit and took it through App Store and Google Play review. The app is live on both stores at version 1.6. I also work on the Next.js web app.
+Since March 2026 I have been an independent contractor for an Australian retail investing platform. I built its iOS and Android app from the first commit and took it through App Store and Google Play review. The app is live on both stores. I also work on the Next.js web app.
 
 ### How I work
 
