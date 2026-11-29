@@ -8,7 +8,7 @@ Since March 2026 I have been an independent contractor for an Australian retail 
 
 ### How I work
 
-Most implementation goes through AI coding agents (Claude Code) in a workflow I designed: small tickets, test evidence before every merge, and my approval on scope and releases. Client code lives in client repositories, so this profile shows little of it.
+Most implementation goes through AI coding agents (Claude Code) in a workflow I designed: small tickets, test evidence before every merge, and my approval on scope and releases.
 
 ### Stack
 
