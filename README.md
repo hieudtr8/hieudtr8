@@ -10,7 +10,6 @@ See how I deliver: [hieudtr8.com](https://hieudtr8.com)
 - I settle the details myself and bring back only the questions that need a business decision.
 - Nothing I ship merges without test evidence. I hand-test the risky changes and approve every release.
 - I fit new work to the design system that is already there, and I care about spacing, motion and wording as much as the code.
-- I say what I checked and what I did not.
 
 ### Stack
 
