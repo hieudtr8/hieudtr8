@@ -1,4 +1,4 @@
-# Hieu (Harlan) Do
+<a href="https://hieudtr8.com"><img src="banner.svg" alt="Hieu (Harlan) Do, Product Engineer, mobile and web. Kit No. HD-404." width="100%"></a>
 
 Product engineer for mobile and web, in Hanoi, Vietnam (GMT+7). 1 vague sentence in, 1 shipped product out.
 

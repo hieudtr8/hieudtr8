@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" role="img" aria-label="Hieu (Harlan) Do, Product Engineer, mobile and web. Kit No. HD-404.">
+  <title>Hieu (Harlan) Do, Product Engineer, mobile and web</title>
+  <rect width="860" height="230" rx="12" fill="#1c5a45"/>
+  <g fill="none" stroke="#2f7a61" stroke-width="1.5"><circle cx="18" cy="18" r="4"/><circle cx="842" cy="18" r="4"/><circle cx="18" cy="212" r="4"/><circle cx="842" cy="212" r="4"/></g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="44" y="52" font-size="13" fill="#e0ebe4" letter-spacing="1.5">KIT NO. HD-404</text>
+    <text x="816" y="60" font-size="12" fill="#f2e85c" text-anchor="end">hieudtr8.com</text>
+    <g font-size="11.5" fill="#f6f9f4">
+      <rect x="44" y="160" width="86" height="26" rx="13" fill="none" stroke="#2f7a61"/><text x="58" y="177">Scale 1:1</text>
+      <rect x="140" y="160" width="76" height="26" rx="13" fill="none" stroke="#2f7a61"/><text x="154" y="177">Parts: 5</text>
+      <rect x="226" y="160" width="214" height="26" rx="13" fill="none" stroke="#2f7a61"/><text x="240" y="177">Supervision: not required</text>
+    </g>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="44" y="98" font-size="40" font-weight="700" fill="#f6f9f4" letter-spacing="-1.2">Hieu (Harlan) Do</text>
+    <text x="44" y="128" font-size="17" fill="#e0ebe4">Product Engineer, mobile &amp; web</text>
+  </g>
+  <g transform="translate(486 118) scale(1.36)" fill="none" stroke="#f6f9f4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="10.5" width="40" height="27" rx="3.2"/><rect x="3.7" y="13.9" width="23.2" height="20.2" rx="1.3"/><circle cx="34.4" cy="18.9" r="2.3"/>
+    <rect x="50" y="10.5" width="31" height="27" rx="1.5"/><rect x="51.6" y="18.1" width="10.4" height="14.8" rx="1"/><rect x="67.3" y="17" width="5.2" height="5.2" rx=".5"/>
+    <circle cx="92.9" cy="12.5" r="2.2"/><circle cx="119.8" cy="12.5" r="2.2"/><circle cx="129.1" cy="12.5" r="2.2"/><circle cx="92.9" cy="35.5" r="2.2"/><circle cx="119.8" cy="35.5" r="2.2"/><circle cx="129.1" cy="35.5" r="2.2"/>
+    <rect x="141" y="10.5" width="31" height="27" rx="1.8"/><path d="M148 31.5l17-15"/>
+    <path d="M182 10.5h16.8a3.2 3.2 0 0 1 3.2 3.2v20.6a3.2 3.2 0 0 1-3.2 3.2h-16.8" stroke-dasharray="2 2.4"/><circle cx="196.4" cy="18.9" r="2.3"/>
+    <rect x="212" y="10.5" width="40" height="27" rx="3.2"/><rect x="215.7" y="13.9" width="23.2" height="20.2" rx="1.3" fill="#f2e85c" fill-opacity=".1"/><circle cx="246.4" cy="18.9" r="2.3"/>
+    <path d="M42 24h6M83 24h6M133 24h6M174 24h6" stroke-dasharray="2 2"/><path d="M204 24h6m-2.4-2.4L210 24l-2.4 2.4"/>
+  </g>
+</svg>
