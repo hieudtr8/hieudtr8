@@ -4,13 +4,13 @@ Product engineer for mobile and web, in Hanoi, Vietnam (GMT+7). 1 vague sentence
 
 See how I deliver: [hieudtr8.com](https://hieudtr8.com)
 
-### Now
-
-Since April 2026 I have been a product engineer at [Quantli](https://quantli.com/), an Australian retail investing platform. I built its iOS and Android app from the first commit and took it through App Store and Google Play review. It is live on both stores. I also work on the Next.js web app.
-
 ### How I work
 
-Most implementation goes through AI coding agents (Claude Code) in a workflow I designed: small tickets, test evidence before every merge, and my approval on scope and releases.
+- A feature is done when it is released and works for the people using it. Until then it is mine.
+- I settle the details myself and bring back only the questions that need a business decision.
+- Nothing I ship merges without test evidence. I hand-test the risky changes and approve every release.
+- I fit new work to the design system that is already there, and I care about spacing, motion and wording as much as the code.
+- I say what I checked and what I did not.
 
 ### Stack
 
