@@ -1,10 +1,12 @@
-# Hi, I'm Harlan
+# Hieu (Harlan) Do
 
-Mobile and web engineer in Hanoi, Vietnam (GMT+7). I build with React Native, Expo, React and Next.js, and I have shipped production software since 2022.
+Product engineer for mobile and web, in Hanoi, Vietnam (GMT+7). 1 vague sentence in, 1 shipped product out.
+
+See how I deliver: [hieudtr8.com](https://hieudtr8.com)
 
 ### Now
 
-Since March 2026 I have been an independent contractor for an Australian retail investing platform. I built its iOS and Android app from the first commit and took it through App Store and Google Play review. The app is live on both stores. I also work on the Next.js web app.
+Since April 2026 I have been a product engineer at [Quantli](https://quantli.com/), an Australian retail investing platform. I built its iOS and Android app from the first commit and took it through App Store and Google Play review. It is live on both stores. I also work on the Next.js web app.
 
 ### How I work
 
@@ -17,8 +19,4 @@ Most implementation goes through AI coding agents (Claude Code) in a workflow I 
 - Backend: Node.js, PostgreSQL, REST, GraphQL, Stripe, AWS Lambda and SQS
 - Testing: Jest, Vitest, Playwright
 
-### Open to
-
-Remote contract work in APAC or European hours.
-
-[LinkedIn](https://linkedin.com/in/hieudtr8) · [Email](mailto:hieudtr8@gmail.com)
+[Portfolio](https://hieudtr8.com) · [LinkedIn](https://linkedin.com/in/hieudtr8) · [Email](mailto:hello@hieudtr8.com)
